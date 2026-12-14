@@ -8,9 +8,10 @@
   --terrace:#3E5F3A;
   --harvest:#C9962F;
   --line:rgba(31,42,72,.18);
-  --serif:"LXGW WenKai TC","Noto Sans TC",sans-serif;
+  --serif:"Noto Serif TC",serif;
   --sans:"Noto Sans TC",system-ui,sans-serif;
-  --num:"Barlow Condensed","Noto Sans TC",sans-serif;
+  --num:"Oswald","Noto Sans TC",sans-serif;
+  --display:"Oswald","Noto Sans TC",sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -37,7 +38,7 @@ a{color:inherit}
 .hero-text{position:absolute;left:clamp(20px,5vw,64px);right:20px;bottom:clamp(24px,6vh,64px);color:var(--snow)}
 .hero-text h1 span{display:inline-block}
 .hero-kicker{font-family:var(--serif);font-size:clamp(16px,2.2vw,24px);letter-spacing:.08em;color:var(--gold);margin-top:10px;text-shadow:0 1px 10px rgba(31,42,72,.95)}
-.hero-text h1{font-size:clamp(38px,5.2vw,72px);letter-spacing:.01em;line-height:1.1;text-shadow:0 2px 18px rgba(31,42,72,.9)}
+.hero-text h1{font-family:var(--display);font-weight:500;text-transform:uppercase;font-size:clamp(40px,6.4vw,92px);letter-spacing:.02em;line-height:1.05;text-shadow:0 2px 18px rgba(31,42,72,.9)}
 .hero-sub{margin-top:18px;font-size:clamp(15px,1.9vw,19px);line-height:1.7;text-shadow:0 1px 10px rgba(31,42,72,.95)}
 
 /* sections */
